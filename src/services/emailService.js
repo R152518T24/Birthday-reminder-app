@@ -3,15 +3,15 @@ const nodemailer = require('nodemailer');
 const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: {
-    user: 'chukwunyemrobert@gmail.com', // Replace with your Gmail
-    pass: 'vwum ujwl mpkh mbpl' // Replace with Gmail App Password (not regular password)
+    user: process.env.EMAIL_USER, // Replace with your Gmail
+    pass: process.env.EMAIL_PASS // Replace with Gmail App Password (not regular password)
   }
 });
 
 // Function to send birthday email
 async function sendBirthdayEmail(user) {
   const mailOptions = {
-    from: 'chukwunyemrobert@gmail.com',
+    from: process.env.EMAIL_USER,
     to: user.email,
     subject: '🎉 Happy Birthday! 🎂',
     html: `
