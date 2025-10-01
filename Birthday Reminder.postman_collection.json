@@ -1,0 +1,59 @@
+{
+	"info": {
+		"_postman_id": "3d378290-19b4-4c94-9403-1fd0f22a0970",
+		"name": "Birthday Reminder",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43917971",
+		"_collection_link": "https://robert-3369759.postman.co/workspace/Robert's-Workspace~56c4b8f6-579f-4da5-8476-f9cd47bb960d/collection/43917971-3d378290-19b4-4c94-9403-1fd0f22a0970?action=share&source=collection_link&creator=43917971"
+	},
+	"item": [
+		{
+			"name": "Add a new customer",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Customers",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Duplicate email",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Delete a Customer",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Birthday check",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Test if App is running",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
